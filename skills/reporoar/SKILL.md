@@ -28,7 +28,7 @@ RepoRoar generates reviewable drafts. It does not auto-post, spam communities, o
 
 ## Platform Fit
 
-Score each MVP platform with these criteria:
+Score each supported platform with these criteria:
 
 - `audience_fit`
 - `content_format_fit`
@@ -38,7 +38,7 @@ Score each MVP platform with these criteria:
 - `self_promotion_risk`
 - `evidence_strength`
 
-Do not treat GitHub itself as a promotion platform in the MVP. GitHub is the input source.
+Do not treat GitHub itself as a promotion platform. GitHub is the input source.
 
 ## Evidence Discipline
 

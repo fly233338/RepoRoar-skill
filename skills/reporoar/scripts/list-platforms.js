@@ -17,7 +17,7 @@ const ORDER = [
 function usage() {
   console.error(`Usage:
   node scripts/list-platforms.js [--json]
-  node reporoar-skill/scripts/list-platforms.js [--json]`);
+  node skills/reporoar/scripts/list-platforms.js [--json]`);
 }
 
 function parseArgs(argv) {
