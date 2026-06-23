@@ -1,0 +1,4 @@
+.codex/
+.tmp-promo-kit/
+.tmp-repo-context.json
+node_modules/

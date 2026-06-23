@@ -1,0 +1,4 @@
+interface:
+  display_name: "RepoRoar"
+  short_description: "Promotion kits for open-source repos"
+  default_prompt: "Use $reporoar to turn this GitHub repository into a human-reviewable promotion kit."
