@@ -19,10 +19,12 @@ RepoRoar generates reviewable drafts. It does not auto-post, spam communities, o
 4. Read only high-signal files. Do not dump the whole repository into context.
 5. Build project positioning in `promo-kit/01-positioning.md`.
 6. Mine promotional signals in `promo-kit/02-promo-signals.md`.
-7. Read `references/platform-playbook.md`, then score exactly these platforms from 0 to 5: X / Twitter, Zhihu, Bilibili, Douyin, Xiaohongshu, Reddit, YouTube.
-8. Recommend the Top 3 platforms by default. Generate up to 5 only when the fit is clearly strong. Explain low-fit platforms instead of drafting weak content.
-9. Generate platform-specific drafts only for selected platforms under `promo-kit/selected-platforms/`.
-10. Produce `promo-kit/04-evidence-and-risk.md` before finalizing.
+7. Run `node scripts/list-platforms.js` from this skill folder, or read its output if already provided, to see all platform descriptions and output types without loading every platform document.
+8. Score exactly these platforms from 0 to 5: X / Twitter, Zhihu, Bilibili, Douyin, Xiaohongshu, Reddit, YouTube.
+9. Recommend the Top 3 platforms by default. Generate up to 5 only when the fit is clearly strong. Explain low-fit platforms instead of drafting weak content.
+10. Read only the detailed platform documents for selected platforms under `references/platforms/`.
+11. Generate platform-specific drafts only for selected platforms under `promo-kit/selected-platforms/`.
+12. Produce `promo-kit/04-evidence-and-risk.md` before finalizing.
 
 ## Platform Fit
 
@@ -55,7 +57,8 @@ Prefer human review, transparent self-promotion, platform-native tone, evidence-
 ## Resources
 
 - Read `references/repo-reading-protocol.md` for controlled repository intake.
-- Read `references/platform-playbook.md` before platform scoring or draft generation.
+- Run `scripts/list-platforms.js` before platform scoring to load platform descriptions.
+- Read `references/platforms/<platform>.md` only after selecting that platform.
 - Read `references/output-contract.md` for exact `promo-kit/` files and headings.
 - Use `templates/` for markdown skeletons when creating output files.
 - Optionally run `scripts/collect-repo-context.js` to collect repository context into JSON.
