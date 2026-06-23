@@ -10,11 +10,9 @@
   <strong>Paste a GitHub repo. Get a promotion kit.</strong>
 </p>
 
-> GitHub README files do not allow custom JavaScript, so the language switch above uses GitHub-safe anchor buttons instead of a dynamic toggle.
-
 ## English
 
-RepoRoar is a Codex skill for open-source maintainers who ship code but hate marketing. It reads an existing GitHub repository, understands what the project does, finds what is worth promoting, chooses suitable platforms, and generates platform-specific drafts for human review.
+RepoRoar is a skill for open-source maintainers who ship code but do not want to turn every release into a marketing project. It reads an existing GitHub repository, understands what the project does, finds what is worth promoting, chooses suitable platforms, and generates platform-specific drafts for human review.
 
 Most open-source projects ship silently. RepoRoar helps your repo speak.
 
@@ -38,7 +36,7 @@ RepoRoar reads the repository systematically, identifies actual promotional sign
 
 ### Supported Platforms
 
-The MVP supports exactly:
+RepoRoar supports:
 
 - X / Twitter
 - Zhihu
@@ -48,17 +46,17 @@ The MVP supports exactly:
 - Reddit
 - YouTube
 
-GitHub is the input source, not an MVP promotion platform.
+GitHub is the input source, not a promotion platform.
 
 ### Repository Description
 
 ```text
-RepoRoar is a Codex skill that turns an open-source GitHub repository into a human-reviewable promotion kit with positioning, platform fit scoring, and platform-specific drafts.
+RepoRoar turns an open-source GitHub repository into a human-reviewable promotion kit with positioning, platform fit scoring, and platform-specific drafts.
 ```
 
 ### Install
 
-The installable Codex skill is the nested folder:
+The installable skill is the nested folder:
 
 ```text
 reporoar-skill/
@@ -70,26 +68,12 @@ The runtime skill name remains lowercase:
 $reporoar
 ```
 
-For local isolated testing, copy the nested skill folder into a non-global skills directory:
-
-```text
-.local-skills/reporoar-skill/
-```
-
 ### Example Usage
 
-Ask Codex:
+Ask your agent:
 
 ```text
 Use $reporoar to create a promotion kit for https://github.com/user/repo
-```
-
-Helper scripts can be run directly during development:
-
-```powershell
-node reporoar-skill/scripts/collect-repo-context.js https://github.com/user/repo --out repo-context.json
-node reporoar-skill/scripts/list-platforms.js
-node reporoar-skill/scripts/export-promo-kit.js --init --out promo-kit --platforms x-twitter,reddit
 ```
 
 ### Output
@@ -112,9 +96,9 @@ Only selected platforms get draft files.
 RepoRoar keeps platform selection lightweight:
 
 1. Read repository context.
-2. Run `scripts/list-platforms.js` to load compact platform descriptions.
-3. Score all seven MVP platforms.
-4. Open only the detailed documents for selected platforms under `references/platforms/`.
+2. Load compact platform descriptions.
+3. Score all supported platforms.
+4. Open only the detailed documents for selected platforms.
 5. Generate platform-specific drafts.
 
 ### Anti-Spam Policy
@@ -159,7 +143,7 @@ Contributions are welcome. Keep changes anti-spam by default and concise enough 
 
 ## 中文
 
-RepoRoar 是一个面向开源维护者的 Codex skill：它会读取已有 GitHub 仓库，理解项目定位，挖掘值得宣传的亮点，选择适合的平台，并生成可由人工审核的平台化推广草稿。
+RepoRoar 是一个面向开源维护者的 skill：它会读取已有 GitHub 仓库，理解项目定位，挖掘值得宣传的亮点，选择适合的平台，并生成可由人工审核的平台化推广草稿。
 
 大多数开源项目发布时悄无声息。RepoRoar 帮你的仓库开口说话。
 
@@ -183,7 +167,7 @@ RepoRoar 的重点不是“写几段文案”，而是建立一套推广流程�
 
 ### 支持平台
 
-MVP 阶段只支持：
+RepoRoar 支持：
 
 - X / Twitter
 - 知乎
@@ -193,17 +177,17 @@ MVP 阶段只支持：
 - Reddit
 - YouTube
 
-GitHub 是输入来源，不作为当前版本的推广平台。
+GitHub 是输入来源，不作为推广平台。
 
 ### 仓库简介
 
 ```text
-RepoRoar 是一个 Codex skill，可以把开源 GitHub 仓库转成可人工审核的推广包，包括项目定位、平台适配评分和平台化草稿。
+RepoRoar 可以把开源 GitHub 仓库转成可人工审核的推广包，包括项目定位、平台适配评分和平台化草稿。
 ```
 
 ### 安装
 
-可安装的 Codex skill 位于仓库内的嵌套目录：
+可安装的 skill 位于仓库内的嵌套目录：
 
 ```text
 reporoar-skill/
@@ -215,26 +199,12 @@ reporoar-skill/
 $reporoar
 ```
 
-本地隔离测试时，可以把嵌套 skill 目录复制到非全局 skills 目录：
-
-```text
-.local-skills/reporoar-skill/
-```
-
 ### 使用示例
 
-对 Codex 说：
+对你的 agent 说：
 
 ```text
 使用 $reporoar 为 https://github.com/user/repo 生成一套推广包。
-```
-
-开发时也可以直接运行脚本：
-
-```powershell
-node reporoar-skill/scripts/collect-repo-context.js https://github.com/user/repo --out repo-context.json
-node reporoar-skill/scripts/list-platforms.js
-node reporoar-skill/scripts/export-promo-kit.js --init --out promo-kit --platforms x-twitter,reddit
 ```
 
 ### 输出结构
@@ -257,9 +227,9 @@ promo-kit/
 RepoRoar 的平台选择采用渐进式读取：
 
 1. 先读取仓库上下文。
-2. 运行 `scripts/list-platforms.js` 获取所有平台的精简 description。
-3. 对七个平台打分。
-4. 只打开入选平台在 `references/platforms/` 下的详细文档。
+2. 加载所有平台的精简 description。
+3. 对所有支持平台打分。
+4. 只打开入选平台的详细文档。
 5. 生成对应平台的文案、视频脚本、截图建议等内容。
 
 ### 反垃圾与反操纵原则
